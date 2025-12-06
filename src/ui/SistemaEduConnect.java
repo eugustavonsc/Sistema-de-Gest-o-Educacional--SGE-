@@ -19,8 +19,7 @@ public class SistemaEduConnect {
         do {
             exibirMenu();
             try {
-                String entrada = scanner.nextLine();
-                // Verifica se a entrada não está vazia antes de converter
+                String entrada = scanner.nextLine().trim();
                 if (!entrada.isEmpty()) {
                     opcao = Integer.parseInt(entrada);
                 } else {
@@ -35,7 +34,7 @@ public class SistemaEduConnect {
             }
             
         } while (opcao != 0);
-        
+        scanner.close();
         System.out.println("Sistema encerrado com sucesso.");
     }
 
